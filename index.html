@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Snake</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen" class="screen active">
+        <h1 class="glitch" data-text="CYBER SNAKE">CYBER SNAKE</h1>
+        <button id="start-btn">INITIALIZE</button>
+    </div>
+    <div id="game-screen" class="screen">
+        <canvas id="game-canvas"></canvas>
+        <div id="score-display">SCORE: 0</div>
+    </div>
+    <div id="game-over-screen" class="screen">
+        <h2>GAME OVER</h2>
+        <p id="final-score">Final Score: 0</p>
+        <button id="restart-btn">RESTART</button>
+        <button id="leaderboard-btn">LEADERBOARD</button>
+    </div>
+    <div id="leaderboard-screen" class="screen">
+        <h2>LEADERBOARD</h2>
+        <ol id="leaderboard-list"></ol>
+        <button id="back-btn">BACK</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
